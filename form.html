@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: sans-serif;
+      min-height: 100vh;
+      display: flex;
+      background: #f5f5f5;
+    }
+
+    .content {
+      flex: 1;
+      padding: 2rem 1.5rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .card-form { max-width: 420px; width: 100%; }
+    .card-info { width: 160px; flex-shrink: 0; }
+
+    h2 { font-size: 1.1rem; font-weight: 500; margin-bottom: 0.3rem; }
+    .sub { font-size: 0.85rem; color: #666; margin-bottom: 1.25rem; }
+
+    label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    input:focus { border-color: #888; box-shadow: 0 0 0 3px rgba(0,0,0,0.08); }
+
+    .field { margin-bottom: 0.85rem; }
+
+    button {
+      width: 100%;
+      padding: 0.55rem 1rem;
+      font-size: 0.9rem;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover { background: #f0f0f0; }
+
+    .output {
+      margin-top: 0.9rem;
+      padding: 0.6rem 0.85rem;
+      background: #f9f9f9;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      display: none;
+    }
+
+    .id-label { font-size: 0.75rem; font-weight: 500; color: #555; margin-bottom: 8px; }
+    .id-value  { font-size: 0.95rem; font-weight: 500; color: #111; }
+    .id-value.empty { color: #bbb; font-weight: 400; }
+  </style>
+</head>
+<body>
+
+  <script src="nav.js"></script>
+
+  <main class="content">
+    <div class="card card-form">
+      <h2>Your details</h2>
+      <p class="sub">Fill in the form below.</p>
+      <div class="field"><label>Full name</label><input type="text" id="f-name" placeholder="Jane Smith" /></div>
+      <div class="field"><label>Email address</label><input type="email" id="f-email" placeholder="jane@example.com" /></div>
+      <div class="field"><label>Company</label><input type="text" id="f-company" placeholder="Acme Inc." /></div>
+      <div class="field"><label>Role</label><input type="text" id="f-role" placeholder="e.g. Designer" /></div>
+      <button onclick="handleForm()">Submit form</button>
+      <div class="output" id="form-output"></div>
+    </div>
+
+    <div class="card card-info">
+      <p class="id-label">Generated ID</p>
+      <p class="id-value empty" id="generated-id">—</p>
+      test test
+    </div>
+  </main>
+
+  <script src="form">
+   
+  </script>
+</body>
+</html>
